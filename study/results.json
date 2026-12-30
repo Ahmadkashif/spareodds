@@ -1,0 +1,102 @@
+{
+ "split": "2022-01-01",
+ "first": "2015-10-05",
+ "last": "2026-09-28",
+ "reading": {
+  "orders": 14965,
+  "with a unit price": 1912,
+  "left out": {
+   "no quantity": 4936,
+   "no full stock number": 4258,
+   "repair or service": 2105,
+   "several stock numbers": 1324,
+   "several delivery lines": 258,
+   "several items": 108,
+   "no amount, quantity or date": 39,
+   "more than one quantity": 25
+  }
+ },
+ "by_source": {
+  "air": 335,
+  "army": 368,
+  "navy": 488,
+  "uscg": 721
+ },
+ "parts": 1182,
+ "parts_bought_again": 208,
+ "stated_price_check": {
+  "orders": 57,
+  "within_1_pct": 33,
+  "within_10_pct": 36
+ },
+ "bought_before": {
+  "spareodds": {
+   "orders": 353,
+   "parts": 62,
+   "median_error_pct": 11.4,
+   "within_10_pct": 49.7,
+   "within_25_pct": 62.8,
+   "within_factor_2": 86.7,
+   "inside_range_pct": 80.9,
+   "median_high_over_low": 2.63,
+   "inside_range_95_pct": [
+    71.6,
+    89.9
+   ]
+  },
+  "last price paid": {
+   "orders": 353,
+   "parts": 62,
+   "median_error_pct": 11.4,
+   "within_10_pct": 49.7,
+   "within_25_pct": 62.8,
+   "within_factor_2": 86.7
+  },
+  "last price, 25% either way": {
+   "orders": 353,
+   "parts": 62,
+   "median_error_pct": 11.4,
+   "within_10_pct": 49.7,
+   "within_25_pct": 62.8,
+   "within_factor_2": 86.7,
+   "inside_range_pct": 62.0,
+   "median_high_over_low": 1.67,
+   "inside_range_95_pct": [
+    50.6,
+    72.9
+   ]
+  },
+  "average of past prices": {
+   "orders": 353,
+   "parts": 62,
+   "median_error_pct": 12.0,
+   "within_10_pct": 46.0,
+   "within_25_pct": 61.4,
+   "within_factor_2": 88.1
+  }
+ },
+ "never_bought_before": {
+  "spareodds": {
+   "orders": 207,
+   "parts": 207,
+   "median_error_pct": 77.9,
+   "within_10_pct": 5.3,
+   "within_25_pct": 15.0,
+   "within_factor_2": 36.7,
+   "inside_range_pct": 82.1,
+   "median_high_over_low": 90.47,
+   "inside_range_95_pct": [
+    76.8,
+    87.4
+   ]
+  },
+  "middle price in the supply class": {
+   "orders": 207,
+   "parts": 207,
+   "median_error_pct": 81.7,
+   "within_10_pct": 4.8,
+   "within_25_pct": 10.6,
+   "within_factor_2": 28.0
+  }
+ }
+}
